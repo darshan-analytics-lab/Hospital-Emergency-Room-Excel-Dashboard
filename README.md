@@ -70,6 +70,6 @@ The dashboard is intended for educational, analytical, and demonstration purpose
 
 Created and maintained by **Darshan Kangane**.
 
-Copyright (c) Krishna Chavan. All rights reserved.
+Copyright (c) Darshan Kangane. All rights reserved.
 
 Unauthorized reproduction, distribution, modification, or commercial use of this project and its assets is prohibited without written permission from the copyright holder.
