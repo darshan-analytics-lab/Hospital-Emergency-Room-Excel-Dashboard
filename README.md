@@ -68,7 +68,7 @@ The dashboard is intended for educational, analytical, and demonstration purpose
 
 ## Author and Copyright
 
-Created and maintained by **Krishna Chavan**.
+Created and maintained by **Darshan Kangane**.
 
 Copyright (c) Krishna Chavan. All rights reserved.
 
